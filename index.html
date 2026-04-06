@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Crypto Dashboard</title>
+
+<style>
+
+body{
+background:#0f172a;
+color:white;
+font-family:Arial;
+margin:0;
+padding:0;
+}
+
+.header{
+text-align:center;
+padding:30px;
+font-size:30px;
+font-weight:bold;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+width:250px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card h2{
+margin-top:0;
+}
+
+.price{
+font-size:20px;
+margin-top:10px;
+}
+
+.buy{
+color:#22c55e;
+}
+
+.sell{
+color:#ef4444;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+🚀 Crypto Trading Dashboard
+</div>
+
+<div class="container">
+
+<div class="card">
+<h2>Bitcoin</h2>
+<div class="price buy">Buy: <span id="btcBuy">-</span></div>
+<div class="price sell">Sell: <span id="btcSell">-</span></div>
+</div>
+
+<div class="card">
+<h2>Ethereum</h2>
+<div class="price buy">Buy: <span id="ethBuy">-</span></div>
+<div class="price sell">Sell: <span id="ethSell">-</span></div>
+</div>
+
+<div class="card">
+<h2>USDT / RUB</h2>
+<div class="price buy">Buy: <span id="rubBuy">-</span></div>
+<div class="price sell">Sell: <span id="rubSell">-</span></div>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
